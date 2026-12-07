@@ -1,0 +1,5 @@
+originales/
+*.xls
+*.xlsx
+*.xml
+.DS_Store
